@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Coffee World</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <h1 class="logo">My Coffee World</h1>
+        <nav class="nav">
+            <a href="#menu">Menu</a>
+            <a href="#cart">Cart</a>
+            <a href="#order">Order</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Menu Section -->
+        <section id="menu" class="menu-section">
+            <h2>Our Menu</h2>
+            <div class="categories" id="categories"></div>
+            <div class="menu-items" id="menu-items"></div>
+        </section>
+
+        <!-- Cart Panel -->
+        <section id="cart" class="cart-panel">
+            <h2>Shopping Cart</h2>
+            <ul id="cart-items" class="cart-items"></ul>
+            <div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
+        </section>
+
+        <!-- Order Form -->
+        <section id="order" class="order-form-section">
+            <h2>Place Your Order</h2>
+            <form id="order-form">
+                <label>
+                    Name:
+                    <input type="text" id="customer-name" required />
+                </label>
+                <label>
+                    Phone:
+                    <input type="tel" id="customer-phone" required />
+                </label>
+                <label>
+                    Table Number (or Pickup):
+                    <input type="text" id="customer-table" required />
+                </label>
+                <label>
+                    Notes (optional):
+                    <textarea id="customer-notes"></textarea>
+                </label>
+                <button type="submit" class="confirm-btn">Confirm Order</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Success Popup -->
+    <div id="success-popup" class="popup hidden">
+        <div class="popup-content">
+            <p>✅ Order sent successfully!</p>
+            <button id="close-popup" class="close-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
